@@ -1,5 +1,6 @@
 # Add project specific ProGuard rules here.
--keepattributes *Annotation*
--keepclassmembers class * {
-    @android.webkit.JavascriptInterface <methods>;
-}
+# By default, the flags in this file are appended to flags specified
+# in /sdk/tools/proguard/proguard-android.txt
+
+# Keep maze game classes
+-keep class com.example.mazeapp.** { *; }

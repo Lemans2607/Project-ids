@@ -1,51 +1,65 @@
 ```
-# Android build outputs
+# Android build artifacts
 *.apk
 *.aar
 *.dex
+*.so
 
-# Android build directories
-build/
-.externalNativeBuild/
-.intermediates/
-outputs/
-
-# Gradle
+# Android dependency directories
+app/build/
 .gradle/
-!gradle/wrapper/gradle-wrapper.jar
-
-# Local configuration file (sdk path, etc)
 local.properties
 
-# Log Files
-*.log
-
-# Android Studio Navigation editor temp files
-.navigation/
-
-# Android Studio captures folder
-captures/
-
-# IntelliJ IDEA artifacts
+# Android IDE files
+.idea/
 *.iml
 *.iws
-.idea/
 
-# Generated files
-gen/
-bin/
-obj/
+# General build artifacts
+build/
+dist/
 
-# Keystore
-*.keystore
-*.jks
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
 
-# Proguard
-proguard/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# APK Analyzer
-.apk
+# Environment
+.env
+.env.local
+*.env.*
 
-# Firebase test tools
-.leakcanary/
+# Editors
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```

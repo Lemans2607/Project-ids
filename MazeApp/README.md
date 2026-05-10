@@ -1,17 +1,6 @@
-# Jeu de Labyrinthe Tactile (Maze Game)
+# Jeu de Labyrinthe Tactile - Android
 
-Une application Android de jeu de labyrinthe tactile développée en Java avec Android Studio et Gradle.
-
-## Caractéristiques
-
-- **Labyrinthe 10x10** généré aléatoirement
-- **Contrôles tactiles** intuitifs - touchez les cases adjacentes pour déplacer le joueur
-- **Graphismes simples** : 
-  - Joueur représenté par un cercle bleu
-  - Objectif représenté par un carré vert
-  - Murs en noir sur fond blanc
-- **Message de victoire** quand vous atteignez l'objectif
-- **Rejeu** - touchez l'écran après avoir gagné pour recommencer
+Application Android de labyrinthe tactile développée en Java.
 
 ## Structure du projet
 
@@ -20,73 +9,91 @@ MazeApp/
 ├── app/
 │   ├── src/main/
 │   │   ├── java/com/example/mazeapp/
-│   │   │   ├── MainActivity.java      # Activité principale
-│   │   │   └── MazeView.java          # Vue personnalisée du labyrinthe
+│   │   │   ├── MainActivity.java
+│   │   │   └── MazeView.java
 │   │   ├── res/
+│   │   │   ├── layout/
 │   │   │   ├── values/
-│   │   │   │   ├── strings.xml        # Ressources texte
-│   │   │   │   └── colors.xml         # Couleurs du thème
-│   │   │   └── mipmap-*/              # Icônes de lancement
-│   │   └── AndroidManifest.xml        # Configuration de l'application
-│   └── build.gradle                   # Configuration du module app
-├── gradle/wrapper/
-│   └── gradle-wrapper.properties      # Configuration Gradle
-├── build.gradle                       # Configuration du projet
-├── settings.gradle                    # Paramètres du projet
-├── gradle.properties                  # Propriétés Gradle
-├── gradlew                            # Script Gradle Unix
-└── gradlew.bat                        # Script Gradle Windows
+│   │   │   ├── drawable/
+│   │   │   └── mipmap-*/
+│   │   ├── AndroidManifest.xml
+│   ├── build.gradle
+│   └── proguard-rules.pro
+├── build.gradle
+├── settings.gradle
+├── gradle.properties
+├── local.properties (à configurer)
+└── gradle/wrapper/
 ```
 
 ## Configuration requise
 
 - Android Studio Arctic Fox ou version ultérieure
-- JDK 8 ou version ultérieure
-- SDK Android API 21 minimum (Android 5.0)
-- SDK Android API 34 cible (Android 14)
+- JDK 8 ou supérieur
+- Android SDK (API 21 minimum, API 34 recommandé)
+- Gradle 8.0+
 
-## Comment ouvrir dans Android Studio
+## Compilation
 
-1. Lancez Android Studio
-2. Sélectionnez "Open an Existing Project"
-3. Naviguez vers le dossier `MazeApp`
-4. Cliquez sur "OK"
-5. Laissez Gradle synchroniser le projet
-6. Attendez la fin de l'indexation
+### En ligne avec Android Studio
+1. Ouvrez le dossier `MazeApp` dans Android Studio
+2. Laissez Gradle synchroniser les dépendances
+3. Cliquez sur "Run" ou appuyez sur Shift+F10
 
-## Comment construire et exécuter
-
-### Via Android Studio
-1. Connectez un appareil Android ou démarrez un émulateur
-2. Cliquez sur le bouton "Run" (triangle vert)
-3. Sélectionnez votre appareil
-4. L'application s'installera et se lancera automatiquement
-
-### Via ligne de commande
+### En ligne de commande (nécessite une connexion internet pour la première fois)
 ```bash
-cd MazeApp
 ./gradlew assembleDebug
 ```
 
-L'APK sera généré dans `app/build/outputs/apk/debug/`
+### Compilation OFFLINE
 
-## Comment jouer
+Pour compiler sans connexion internet, vous devez :
 
-1. Le jeu commence avec le joueur (cercle bleu) en haut à gauche
-2. L'objectif (carré vert) est en bas à droite
-3. Touchez une case adjacente (haut, bas, gauche, droite) pour déplacer le joueur
-4. Évitez les murs noirs
-5. Atteignez le carré vert pour gagner !
-6. Après avoir gagné, touchez l'écran pour rejouer
+1. **Avoir Android SDK installé localement**
+   - Configurez `local.properties` avec le chemin de votre SDK :
+     ```
+     sdk.dir=/chemin/vers/votre/Android/sdk
+     ```
+
+2. **Avoir le cache Gradle pré-rempli**
+   - Effectuez une première compilation en ligne pour télécharger :
+     - Gradle wrapper
+     - Plugin Android Gradle
+     - Toutes les dépendances (androidx, material, etc.)
+
+3. **Utiliser le mode offline**
+   ```bash
+   ./gradlew assembleDebug --offline
+   ```
+
+4. **Alternative : Utiliser Gradle installé localement**
+   - Si vous avez Gradle installé globalement :
+   ```bash
+   gradle assembleDebug --offline
+   ```
+
+## Fonctionnalités
+
+- Labyrinthe 10x10 généré procéduralement
+- Contrôles tactiles intuitifs
+- Joueur (cercle bleu) à déplacer vers l'objectif (carré vert)
+- Détection automatique de victoire
+- Option de rejeu après victoire
+- Interface entièrement en français
+
+## Compatibilité
+
+- Android 5.0 (API 21) et versions ultérieures
+- Testé jusqu'à Android 14 (API 34)
+- Orientation portrait uniquement
 
 ## Personnalisation
 
-Vous pouvez modifier le labyrinthe en éditant `MazeView.java` :
-
-- Changez `MAZE_SIZE` pour modifier la taille du labyrinthe
-- Modifiez les couleurs dans la méthode `init()`
-- Ajustez la difficulté en modifiant l'algorithme de génération
+Vous pouvez modifier :
+- La taille du labyrinthe dans `MazeView.java` (variable `MAZE_SIZE`)
+- Les couleurs dans `res/values/colors.xml`
+- Le thème dans `res/values/themes.xml`
 
 ## Licence
 
-Ce projet est fourni à titre éducatif. N'hésitez pas à le modifier et l'améliorer !
+Ce projet est fourni à titre éducatif.
