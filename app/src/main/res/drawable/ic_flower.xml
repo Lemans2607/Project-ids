@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- VectorDrawable: Fleur -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/forest_green_primary"
+        android:pathData="M12,2c0,0 -4,4 -4,7c0,2.5 2,4.5 4,4.5s4,-2 4,-4.5C16,6 12,2 12,2z"/>
+    <path
+        android:fillColor="@color/forest_green_light"
+        android:pathData="M12,22c0,0 4,-4 4,-7c0,-2.5 -2,-4.5 -4,-4.5S8,12.5 8,14.5C8,18 12,22 12,22z"/>
+    <path
+        android:fillColor="@color/amber_sunlight"
+        android:pathData="M2,12c0,0 4,-4 7,-4c2.5,0 4.5,2 4.5,4s-2,4 -4.5,4C6,16 2,12 2,12z"/>
+    <path
+        android:fillColor="@color/amber_light"
+        android:pathData="M22,12c0,0 -4,4 -7,4c-2.5,0 -4.5,-2 -4.5,-4s2,-4 4.5,-4C18,8 22,12 22,12z"/>
+    <path
+        android:fillColor="@color/earth_red_light"
+        android:pathData="M5.64,5.64c0,0 2.83,2.83 2.83,5.66c0,1.5 -1.33,2.83 -2.83,2.83C4.14,14.14 1.31,11.31 1.31,8.47C1.31,6.97 2.64,5.64 4.14,5.64C4.93,5.64 5.64,5.64 5.64,5.64z"/>
+</vector>
