@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette Cameroun Chill & Relax -->
+    
+    <!-- Vert Forêt (Nature) - Couleur principale -->
+    <color name="forest_green_primary">#2E7D32</color>
+    <color name="forest_green_light">#4CAF50</color>
+    <color name="forest_green_dark">#1B5E20</color>
+    
+    <!-- Jaune Ambre (Chaleur/Soleil) - Accents -->
+    <color name="amber_sunlight">#FFC107</color>
+    <color name="amber_light">#FFECB3</color>
+    <color name="amber_dark">#FFA000</color>
+    
+    <!-- Rouge Terre d'Afrique - Boutons d'action -->
+    <color name="earth_red">#C62828</color>
+    <color name="earth_red_light">#EF5350</color>
+    <color name="earth_red_dark">#8E0000</color>
+    
+    <!-- Couleurs Pastels pour l'arrière-plan (Sérénité) -->
+    <color name="pastel_sky">#E3F2FD</color>
+    <color name="pastel_mist">#F5F5F5</color>
+    <color name="pastel_leaf">#E8F5E9</color>
+    
+    <!-- Couleurs de texte -->
+    <color name="text_primary">#1B1B1B</color>
+    <color name="text_secondary">#424242</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    
+    <!-- Blanc et Noir -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Couleur pour les jours fériés -->
+    <color name="holiday_accent">#FF6F00</color>
+</resources>
