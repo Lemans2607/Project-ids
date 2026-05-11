@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- VectorDrawable pour le dos de la carte -->
+<!-- Design simple et léger pour Android Go -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Fond du dos de carte avec dégradé -->
+    <path
+        android:fillColor="@color/forest_green_primary"
+        android:pathData="M8,4 L56,4 C58.209,4 60,5.791 60,8 L60,56 C60,58.209 58.209,60 56,60 L8,60 C5.791,60 4,58.209 4,56 L4,8 C4,5.791 5.791,4 8,4 Z"/>
+
+    <!-- Motif décoratif central (cercle) -->
+    <path
+        android:fillColor="@color/amber_sunlight"
+        android:pathData="M32,20 C36.418,20 40,23.582 40,28 C40,32.418 36.418,36 32,36 C27.582,36 24,32.418 24,28 C24,23.582 27.582,20 32,20 Z"/>
+
+    <!-- Bordure intérieure -->
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M10,6 L54,6 L54,58 L10,58 L10,6 Z"/>
+
+    <!-- Petits points décoratifs aux coins -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M14,10 C15.105,10 16,10.895 16,12 C16,13.105 15.105,14 14,14 C12.895,14 12,13.105 12,12 C12,10.895 12.895,10 14,10 Z"/>
+
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M50,10 C51.105,10 52,10.895 52,12 C52,13.105 51.105,14 50,14 C48.895,14 48,13.105 48,12 C48,10.895 48.895,10 50,10 Z"/>
+
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M14,50 C15.105,50 16,50.895 16,52 C16,53.105 15.105,54 14,54 C12.895,54 12,53.105 12,52 C12,50.895 12.895,50 14,50 Z"/>
+
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M50,50 C51.105,50 52,50.895 52,52 C52,53.105 51.105,54 50,54 C48.895,54 48,53.105 48,52 C48,50.895 48.895,50 50,50 Z"/>
+
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chaînes de caractères pour le jeu Memory -->
+<resources>
+    <string name="app_name">Memory Game</string>
+    <string name="title_memory_game">🎮 Memory Game</string>
+    <string name="moves_label">Coups:</string>
+    <string name="btn_new_game">🔄 Nouveau</string>
+    <string name="btn_play_again">Rejouer</string>
+    <string name="victory_title">🎉 Félicitations!</string>
+    <string name="victory_message_format">Vous avez gagné en %d coups!</string>
+    <string name="toast_new_game">Nouvelle partie !</string>
+    <string name="toast_found">✓ Trouvé !</string>
+    <string name="toast_congratulations">Félicitations ! 🎉</string>
+    <string name="content_description_card_back">Dos de la carte</string>
+    <string name="content_description_card_front">Face de la carte</string>
+</resources>
